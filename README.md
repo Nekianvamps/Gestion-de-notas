@@ -12,10 +12,9 @@ Poner en práctica los conocimientos adquiridos en programación y fortalecer ha
 - Consulta de notas registradas.
 
 ## Tecnologías utilizadas
-- [Agrega aquí los lenguajes y herramientas que utilizaste].
+- java.
 
 ## Estado del proyecto
-En desarrollo.
+terminado backend.
 
-## Autor
-Estudiante de Tecnología en Desarrollo de Software – Universidad Konrad Lorenz.
+
